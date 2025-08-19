@@ -815,7 +815,7 @@ metadata:
 spec:
   project: share-disclosure
   source:
-    repoURL: https://github.com/your-org/share-disclosure-k8s
+    repoURL: https://github.com/our-org/share-disclosure-k8s
     targetRevision: HEAD
     path: manifests/rails
     helm:
@@ -850,7 +850,7 @@ metadata:
 spec:
   description: Share Disclosure Application Stack
   sourceRepos:
-  - 'https://github.com/your-org/share-disclosure-k8s'
+  - 'https://github.com/our-org/share-disclosure-k8s'
   - 'https://charts.bitnami.com/bitnami'
   - 'https://prometheus-community.github.io/helm-charts'
   destinations:
@@ -1079,7 +1079,3 @@ vs Current infrastructure: $761/month = 54% savings
 - **Performance**: 40% improvement in response times
 - **Reliability**: 70% reduction in incidents
 - **Developer Productivity**: 50% faster feature delivery
-
----
-
-**Plan C delivers enterprise-grade, cloud-native infrastructure with advanced observability, security, and operational capabilities, positioning the platform for long-term scalability and multi-cloud flexibility.**
