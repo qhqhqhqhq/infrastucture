@@ -227,5 +227,3 @@ All three plans deliver:
 - **Better security** (modern, updated systems)
 - **Easier maintenance** (less manual work required)
 - **Faster deployments** (new features delivered quicker)
-
-The investment in any of these plans pays for itself within 3-6 months through cost savings alone, while providing substantial improvements in reliability, security, and operational efficiency.
